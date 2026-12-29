@@ -126,7 +126,7 @@ export default function App() {
         </section>
 
         <section className="processo">
-          <img src="/img/DQPRI8_EVjV.webp" alt="Bolsa amarela de miçangas fotografada ao ar livre, com um gato ao lado" loading="lazy" />
+          <img src="/img/DBhVSW3y_VF.webp" alt="Bolsa azul royal de miçangas com alça de mão, alça longa e detalhe dourado, sobre fundo escuro" loading="lazy" style={{ objectPosition: 'center 58%' }} />
           <div className="processo-txt">
             <p className="eyebrow claro">O processo</p>
             <h2>“E assim nasce mais uma”</h2>
