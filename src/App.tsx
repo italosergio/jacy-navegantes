@@ -5,6 +5,12 @@ import Lightbox from './components/Lightbox'
 
 const WA_GERAL = wa('Olá! Vi o catálogo da Jacy Navegantes e quero saber mais sobre as bolsas de miçangas feitas à mão.')
 
+// Marquee: a sequência se repete vezes suficientes para a trilha cobrir a tela
+// inteira em qualquer largura; a animação anda exatamente uma sequência
+// (ver @keyframes rola em styles.css), então o loop não tem buraco nem salto.
+const MARQUEE_SEQ = 'feito à mão ✦ exclusividade ✦ charme ✦ Barreirinhas ✦ miçanga a miçanga ✦'
+const MARQUEE_REPS = 8
+
 export default function App() {
   const [scrolled, setScrolled] = useState(false)
   const [filtro, setFiltro] = useState<FiltroId>('todas')
@@ -57,7 +63,11 @@ export default function App() {
         </section>
 
         <div className="marquee" aria-hidden="true">
-          <span>feito à mão ✦ exclusividade ✦ charme ✦ Barreirinhas ✦ miçanga a miçanga ✦ feito à mão ✦ exclusividade ✦ charme ✦ Barreirinhas ✦ miçanga a miçanga ✦</span>
+          <div className="marquee-track">
+            {Array.from({ length: MARQUEE_REPS }, (_, i) => (
+              <span key={i} className="marquee-seq">{MARQUEE_SEQ}</span>
+            ))}
+          </div>
         </div>
 
         <section id="marca" className="marca">

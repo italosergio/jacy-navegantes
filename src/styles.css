@@ -50,8 +50,11 @@ h2{font-size:clamp(2rem,4.5vw,3.2rem)}
   clip-path:polygon(10px 0,100% 0,100% calc(100% - 10px),calc(100% - 10px) 100%,0 100%,0 10px)}
 
 .marquee{background:var(--ink);color:var(--paper2);overflow:hidden;padding:.8rem 0;white-space:nowrap}
-.marquee span{display:inline-block;font-family:'Fraunces',serif;font-style:italic;font-size:1.15rem;letter-spacing:.12em;animation:rola 36s linear infinite}
-@keyframes rola{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.marquee-track{display:flex;width:max-content;animation:rola 36s linear infinite;will-change:transform}
+.marquee-seq{flex:0 0 auto;padding-right:.5em;font-family:'Fraunces',serif;font-style:italic;font-size:1.15rem;letter-spacing:.12em}
+/* anda exatamente 1 das 8 sequências da trilha: loop perfeito, sem área vazia */
+@keyframes rola{from{transform:translateX(0)}to{transform:translateX(calc(-100% / 8))}}
+@media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
 
 section{padding:clamp(3.5rem,8vw,7rem) clamp(1.2rem,6vw,6rem)}
 .sec-head{max-width:44rem;margin-bottom:2.6rem;display:grid;gap:.9rem}
