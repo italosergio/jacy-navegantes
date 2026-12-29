@@ -55,8 +55,6 @@ export const pecas: Peca[] = [
     desc:'Bolsa de miçangas transparentes segurada nas mãos, direto do processo no ateliê.' },
   { id:'rosa-nascimento', cat:'atelie', titulo:'Peça rosa recém-nascida', img:'/img/DO9fdqhj87x.webp', post:'DO9fdqhj87x', reel:true,
     desc:'Peça rosa translúcida recém-terminada — “e assim nasce mais uma”, na legenda.' },
-  { id:'amarela-companhia', cat:'atelie', titulo:'Bolsa amarela em boa companhia', img:'/img/DQPRI8_EVjV.webp', post:'DQPRI8_EVjV',
-    desc:'Bolsa amarela/âmbar fotografada no Sítio Paraíso do Caju, com visita ilustre.' },
 ]
 
 export const filtros: Filtro[] = [
