@@ -44,7 +44,7 @@ h2{font-size:clamp(2rem,4.5vw,3.2rem)}
 
 /* hero editorial dividido — tudo cabe na primeira tela (≤100svh com header) */
 .hero{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;
-  gap:clamp(2rem,5vw,5rem);min-height:calc(100svh - 55px);
+  gap:clamp(2rem,5vw,5rem);min-height:calc(100svh - 36px);
   padding:92px clamp(1.2rem,6vw,6rem) 44px}
 .hero-txt{display:flex;flex-direction:column;justify-content:center;gap:1.15rem}
 .hero-txt h1{font-size:clamp(2.7rem,4.7vw,4.35rem);font-weight:300}
@@ -64,9 +64,10 @@ h2{font-size:clamp(2rem,4.5vw,3.2rem)}
   padding:.45rem 1rem;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;
   border:1px solid rgba(195,154,74,.45);border-radius:0}
 
-.marquee{background:var(--ink);color:var(--paper2);overflow:hidden;padding:.8rem 0;white-space:nowrap}
-.marquee-track{display:flex;width:max-content;animation:rola 36s linear infinite;will-change:transform}
-.marquee-seq{flex:0 0 auto;padding-right:.5em;font-family:'Fraunces',serif;font-style:italic;font-size:1.15rem;letter-spacing:.12em}
+/* faixa fininha: ~36px de altura; duração ajustada p/ manter a velocidade */
+.marquee{background:var(--ink);color:var(--paper2);overflow:hidden;padding:.45rem 0;white-space:nowrap}
+.marquee-track{display:flex;width:max-content;animation:rola 30.7s linear infinite;will-change:transform}
+.marquee-seq{flex:0 0 auto;padding-right:.5em;font-family:'Fraunces',serif;font-style:italic;font-size:.98rem;line-height:1.35;letter-spacing:.12em}
 /* anda exatamente 1 das 8 sequências da trilha: loop perfeito, sem área vazia */
 @keyframes rola{from{transform:translateX(0)}to{transform:translateX(calc(-100% / 8))}}
 @media(prefers-reduced-motion:reduce){.marquee-track{animation:none}}
