@@ -97,6 +97,7 @@ export default function App() {
               <li><strong>Peças autorais</strong> — cores e formatos do ateliê</li>
               <li><strong>De Barreirinhas</strong> — direto dos Lençóis Maranhenses</li>
             </ul>
+            <a className="btn btn-line" href="https://www.instagram.com/jacynavegantes_/" target="_blank" rel="noreferrer">Ver no Instagram</a>
           </div>
         </section>
 
