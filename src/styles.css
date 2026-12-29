@@ -10,36 +10,27 @@ h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:400;line-height:1.12}
 h2{font-size:clamp(2rem,4.5vw,3.2rem)}
 .eyebrow{text-transform:uppercase;letter-spacing:.32em;font-size:.72rem;font-weight:600;color:var(--gold)}
 .eyebrow.claro{color:var(--gold2)}
-/* Botão único da Jacy — "alça de miçangas": forma orgânica assimétrica
-   (curva cheia de alça com um nó suave no canto), fio dourado interno como
-   a costura da trama e uma miçanga pérola que desliza no hover. */
-.btn{position:relative;isolation:isolate;display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
-  padding:.92rem 1.9rem .92rem 2.35rem;font-family:inherit;font-weight:600;letter-spacing:.14em;
-  text-transform:uppercase;font-size:.78rem;line-height:1.2;text-decoration:none;cursor:pointer;
-  border:1px solid transparent;border-radius:999px 999px 999px 12px;
-  transition:transform .35s cubic-bezier(.22,1,.36,1),border-radius .45s cubic-bezier(.22,1,.36,1),
-    background-color .3s ease,color .3s ease,border-color .3s ease,box-shadow .35s ease}
-.btn::before{content:'';position:absolute;inset:4px;border:1px solid currentColor;opacity:.28;
-  border-radius:inherit;pointer-events:none;transition:opacity .3s ease,inset .35s cubic-bezier(.22,1,.36,1)}
-.btn::after{content:'';position:absolute;left:1.15rem;top:50%;width:8px;height:8px;border-radius:50%;
-  transform:translateY(-50%);
-  background:radial-gradient(circle at 32% 30%,#fffdf4 0 22%,#e8cf96 45%,var(--gold) 78%,#7d5c22 100%);
-  box-shadow:0 0 0 1px rgba(125,92,34,.35);
-  transition:transform .45s cubic-bezier(.22,1,.36,1)}
-.btn:hover{transform:translateY(-2px);border-radius:999px 999px 12px 999px}
-.btn:hover::before{opacity:.55;inset:3px}
-.btn:hover::after{transform:translateY(-50%) translateX(4px) scale(1.18)}
-.btn:active{transform:translateY(0) scale(.98)}
+/* Botão da Jacy — "quadrado vazado" (conceito 5, escolhido por Ítalo):
+   retângulo de borda fina, sem raio e sem sombra; no hover preenche de
+   dourado. Minimalista: tipografia espaçada e um gesto só. */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  padding:.95rem 1.85rem;font-family:inherit;font-weight:500;letter-spacing:.16em;
+  text-transform:uppercase;font-size:.76rem;line-height:1.2;text-decoration:none;cursor:pointer;
+  background:transparent;border:1px solid var(--ink);border-radius:0;
+  transition:transform .38s cubic-bezier(.22,1,.36,1),
+    background-color .3s ease,color .3s ease,border-color .3s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(0)}
 .btn:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
-.btn-navy{background:linear-gradient(120deg,#1d2c4a,var(--ink) 60%);color:#f7f1e6;border-color:rgba(195,154,74,.5)}
-.btn-navy:hover{background:linear-gradient(120deg,#273c63,#1a2947 60%);box-shadow:0 10px 22px -14px rgba(22,35,60,.65)}
-.btn-gold{background:linear-gradient(120deg,var(--gold2),var(--gold) 55%,#8a682a);color:#fff8ea;border-color:rgba(125,92,34,.45)}
-.btn-gold:hover{background:linear-gradient(120deg,#d3ab5e,#b3893d 55%,#96702e);box-shadow:0 10px 22px -14px rgba(138,104,42,.7)}
-.btn-line{background:rgba(255,253,247,.55);color:var(--ink);border-color:rgba(168,127,52,.75)}
-.btn-line:hover{background:#efe2c8;border-color:var(--gold)}
-.btn-sm{padding:.62rem 1.35rem .62rem 1.85rem;font-size:.7rem;letter-spacing:.12em}
-.btn-sm::after{left:.95rem;width:7px;height:7px}
-@media(prefers-reduced-motion:reduce){.btn,.btn::before,.btn::after{transition:none}.btn:hover{transform:none}}
+.btn-navy{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.btn-navy:hover{background:var(--gold);border-color:var(--gold);color:#fffdf7}
+.btn-gold{background:var(--gold);color:#fffdf7;border-color:var(--gold)}
+.btn-gold:hover{background:transparent;color:var(--gold)}
+.processo-txt .btn-gold:hover,.lb-fig .btn-gold:hover{color:var(--gold2)}
+.btn-line{background:rgba(255,253,247,.55);color:var(--ink);border-color:rgba(168,127,52,.9)}
+.btn-line:hover{background:var(--gold);border-color:var(--gold);color:#fffdf7}
+.btn-sm{padding:.64rem 1.3rem;font-size:.68rem;letter-spacing:.13em}
+@media(prefers-reduced-motion:reduce){.btn{transition:none}.btn:hover{transform:none}}
 
 /* header: transparente sobre o hero, fosco ao rolar */
 .hdr{position:fixed;inset:0 0 auto 0;z-index:50;display:flex;align-items:center;gap:2rem;
@@ -49,7 +40,7 @@ h2{font-size:clamp(2rem,4.5vw,3.2rem)}
 .hdr nav{display:flex;gap:1.8rem;margin-left:auto}
 .hdr nav a{color:var(--ink);text-decoration:none;text-transform:uppercase;letter-spacing:.16em;font-size:.74rem;font-weight:500}
 .hdr nav a:hover{color:var(--gold)}
-.hdr-cta{padding:.68rem 1.55rem .68rem 2.1rem}
+.hdr-cta{padding:.68rem 1.55rem}
 
 /* hero editorial dividido — tudo cabe na primeira tela (≤100svh com header) */
 .hero{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;
@@ -71,7 +62,7 @@ h2{font-size:clamp(2rem,4.5vw,3.2rem)}
 .hero-foto img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
 .hero-tag{position:absolute;left:1rem;bottom:1rem;background:rgba(22,35,60,.82);color:#f7f1e6;
   padding:.45rem 1rem;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;
-  border:1px solid rgba(195,154,74,.45);border-radius:999px 999px 999px 10px}
+  border:1px solid rgba(195,154,74,.45);border-radius:0}
 
 .marquee{background:var(--ink);color:var(--paper2);overflow:hidden;padding:.8rem 0;white-space:nowrap}
 .marquee-track{display:flex;width:max-content;animation:rola 36s linear infinite;will-change:transform}
@@ -96,20 +87,18 @@ section{padding:clamp(3.5rem,8vw,7rem) clamp(1.2rem,6vw,6rem)}
 
 .catalogo{background:linear-gradient(var(--paper),var(--paper2))}
 .filtros{display:flex;gap:.7rem;flex-wrap:wrap;margin-bottom:2.4rem}
-.filtro{position:relative;background:rgba(255,253,247,.5);border:1px solid rgba(168,127,52,.7);color:var(--ink);
-  padding:.68rem 1.5rem .68rem 1.9rem;cursor:pointer;font-family:inherit;font-weight:600;
-  letter-spacing:.12em;text-transform:uppercase;font-size:.74rem;border-radius:999px 999px 999px 10px;
-  transition:transform .35s cubic-bezier(.22,1,.36,1),border-radius .45s cubic-bezier(.22,1,.36,1),
+.filtro{background:rgba(255,253,247,.5);border:1px solid rgba(168,127,52,.9);color:var(--ink);
+  padding:.68rem 1.5rem;cursor:pointer;font-family:inherit;font-weight:500;
+  letter-spacing:.13em;text-transform:uppercase;font-size:.74rem;border-radius:0;
+  transition:transform .38s cubic-bezier(.22,1,.36,1),
     background-color .3s ease,color .3s ease,border-color .3s ease}
-.filtro::after{content:'';position:absolute;left:.95rem;top:50%;width:6px;height:6px;border-radius:50%;
-  transform:translateY(-50%);background:radial-gradient(circle at 32% 30%,#fffdf4 0 22%,#e8cf96 45%,var(--gold) 80%);
-  transition:transform .45s cubic-bezier(.22,1,.36,1)}
 .filtro small{opacity:.65;font-weight:400}
-.filtro:hover{background:#efe2c8;transform:translateY(-2px);border-radius:999px 999px 10px 999px}
-.filtro:hover::after{transform:translateY(-50%) translateX(3px) scale(1.2)}
-.filtro:active{transform:translateY(0) scale(.98)}
+.filtro:hover{background:var(--gold);border-color:var(--gold);color:#fffdf7;transform:translateY(-2px)}
+.filtro:active{transform:translateY(0)}
 .filtro:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
-.filtro.on{background:linear-gradient(120deg,#1d2c4a,var(--ink) 60%);color:var(--paper);border-color:rgba(195,154,74,.55)}
+.filtro.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.filtro.on:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+@media(prefers-reduced-motion:reduce){.filtro{transition:none}.filtro:hover{transform:none}}
 .grade{display:grid;grid-template-columns:repeat(3,1fr);gap:2.2rem 1.8rem}
 .card{background:#fffdf7;border:1px solid var(--line);display:flex;flex-direction:column}
 .card-foto{position:relative;border:0;padding:0;cursor:zoom-in;background:#e9dfca;overflow:hidden}
@@ -117,7 +106,7 @@ section{padding:clamp(3.5rem,8vw,7rem) clamp(1.2rem,6vw,6rem)}
 .card:hover .card-foto img{transform:scale(1.045)}
 .card-zoom{position:absolute;right:.9rem;bottom:.9rem;background:rgba(22,35,60,.85);color:#fff;padding:.4rem 1rem;
   font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;opacity:0;transition:opacity .25s;
-  border:1px solid rgba(195,154,74,.5);border-radius:999px 999px 999px 9px}
+  border:1px solid rgba(195,154,74,.5);border-radius:0}
 .card:hover .card-zoom{opacity:1}
 .card-info{padding:1.3rem 1.4rem 1.5rem;display:grid;gap:.55rem;flex:1}
 .card-info h3{font-size:1.35rem}
@@ -144,6 +133,7 @@ section{padding:clamp(3.5rem,8vw,7rem) clamp(1.2rem,6vw,6rem)}
 .faq-item button{width:100%;background:none;border:0;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;
   padding:1.3rem .2rem;font-family:'Fraunces',serif;font-size:1.25rem;color:var(--ink);text-align:left}
 .faq-item button span{color:var(--gold);font-size:1.6rem;line-height:1}
+.faq-item button:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
 .faq-item p{padding:0 .2rem 1.5rem;color:var(--ink2);font-weight:300;max-width:44rem}
 
 .contato{text-align:center;display:grid;justify-items:center;gap:1.4rem;background:var(--paper2)}
@@ -171,8 +161,10 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;paddin
   background:none;border:0;color:#fff;cursor:pointer}
 .lb-arrow{position:absolute;top:50%;transform:translateY(-50%);width:58px;height:58px;font-size:2.4rem;
   background:rgba(247,241,230,.1);border:1px solid rgba(195,154,74,.55);color:#fff;cursor:pointer;
-  border-radius:999px 999px 999px 14px;transition:background-color .3s ease,border-radius .45s cubic-bezier(.22,1,.36,1)}
-.lb-arrow:hover{background:rgba(168,127,52,.5);border-radius:999px 999px 14px 999px}
+  border-radius:0;transition:background-color .3s ease,border-color .3s ease}
+.lb-arrow:hover{background:var(--gold);border-color:var(--gold)}
+.lb-arrow:focus-visible,.lb-x:focus-visible{outline:2px solid var(--gold2);outline-offset:3px}
+@media(prefers-reduced-motion:reduce){.lb-arrow{transition:none}}
 .lb-prev{left:1.2rem}.lb-next{right:1.2rem}
 .lb-thumbs{position:absolute;left:50%;transform:translateX(-50%);bottom:1.1rem;display:flex;gap:.55rem;max-width:94vw;overflow-x:auto;padding:.2rem}
 .lb-thumbs button{border:2px solid transparent;padding:0;background:none;cursor:pointer;flex:0 0 auto;opacity:.55}
@@ -184,7 +176,7 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;paddin
   .hdr nav{display:none}
   .hdr{gap:1rem;padding:.55rem 1rem}
   .brand img{height:40px}
-  .hdr-cta{margin-left:auto;padding:.66rem 1.3rem .66rem 1.95rem}
+  .hdr-cta{margin-left:auto;padding:.66rem 1.3rem}
   .hide-m{display:none}
   /* hero mobile recomposta: texto compacto, foto sem moldura na primeira tela */
   .hero{grid-template-columns:1fr;padding:74px 0 0;min-height:0;gap:0}
@@ -195,9 +187,8 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;paddin
   .hero-txt h1{font-size:2.3rem;line-height:1.1}
   .hero-sub{font-size:1rem;line-height:1.55}
   .hero-txt .hero-btns{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
-  .hero-txt .hero-btns .btn{justify-content:center;text-align:center;padding:.95rem .55rem .95rem 1.55rem;
+  .hero-txt .hero-btns .btn{justify-content:center;text-align:center;padding:.95rem .55rem;
     font-size:.7rem;letter-spacing:.05em;white-space:nowrap}
-  .hero-txt .hero-btns .btn::after{left:.8rem;width:7px;height:7px}
   .hero-note{font-size:.83rem;letter-spacing:.02em;white-space:nowrap}
   .hero-foto{justify-self:stretch;width:auto;height:auto;aspect-ratio:4/3;margin:1.15rem 1.25rem 1.5rem}
   .hero-foto picture{display:block;height:100%}
