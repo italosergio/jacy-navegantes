@@ -56,6 +56,9 @@ export default function App() {
           </div>
           <div className="hero-foto">
             <picture>
+              {/* celular alto: a hero ocupa a tela e o espaço da foto fica
+                  quase quadrado — a foto portrait encaixa sem zoom excessivo */}
+              <source media="(max-width: 760px) and (min-height: 790px)" srcSet="/img/hero.webp" />
               <source media="(max-width: 760px)" srcSet="/img/hero-mobile.webp" />
               <img src="/img/hero.webp" alt="Bolsa de miçangas em tom pérola creme, com alça de mão e alça longa, sobre fundo preto" fetchPriority="high" />
             </picture>
