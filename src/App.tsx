@@ -77,7 +77,7 @@ export default function App() {
             <p className="eyebrow claro">O processo</p>
             <h2>“E assim nasce mais uma”</h2>
             <p>Miçanga a miçanga, a trama vai ganhando forma nas mãos da artesã — o estalo das contas, o brilho que encontra a delicadeza, e de repente a peça está pronta para sair do ateliê e ganhar o mundo, de Barreirinhas para onde você for.</p>
-            <a className="btn btn-gold" href="https://www.instagram.com/jacynavegantes_/" target="_blank" rel="noreferrer">Acompanhar o ateliê no Instagram</a>
+            <a className="btn btn-gold" href="#catalogo" onClick={() => setFiltro('atelie')}>Acompanhar o ateliê</a>
           </div>
         </section>
 
@@ -97,7 +97,6 @@ export default function App() {
               <li><strong>Peças autorais</strong> — cores e formatos do ateliê</li>
               <li><strong>De Barreirinhas</strong> — direto dos Lençóis Maranhenses</li>
             </ul>
-            <a className="btn btn-line" href="https://www.instagram.com/jacynavegantes_/" target="_blank" rel="noreferrer">Ver no Instagram @jacynavegantes_</a>
           </div>
         </section>
 
