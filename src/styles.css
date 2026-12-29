@@ -63,12 +63,13 @@ h2{font-size:clamp(2rem,4.5vw,3.2rem)}
 .hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
 .hero-btns.centro{justify-content:center}
 .hero-note{font-size:.85rem;letter-spacing:.06em;color:var(--ink2)}
-/* foto emoldurada em tamanho elegante, limitada pela altura da tela */
+/* foto sem moldura, em tamanho elegante e limitada pela altura da tela;
+   só um fio dourado fino direto na foto, sem faixa clara em volta */
 .hero-foto{position:relative;justify-self:center;width:min(100%,520px);
-  height:min(72svh,660px);padding:12px;background:#fffdf7;border:1px solid var(--line)}
+  height:min(72svh,660px);outline:1px solid rgba(168,127,52,.5);outline-offset:-1px}
 .hero-foto picture{display:block;height:100%}
 .hero-foto img{width:100%;height:100%;object-fit:cover;object-position:center 30%}
-.hero-tag{position:absolute;left:1.7rem;bottom:1.7rem;background:rgba(22,35,60,.82);color:#f7f1e6;
+.hero-tag{position:absolute;left:1rem;bottom:1rem;background:rgba(22,35,60,.82);color:#f7f1e6;
   padding:.45rem 1rem;font-size:.74rem;letter-spacing:.14em;text-transform:uppercase;
   border:1px solid rgba(195,154,74,.45);border-radius:999px 999px 999px 10px}
 
@@ -185,7 +186,7 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;paddin
   .brand img{height:40px}
   .hdr-cta{margin-left:auto;padding:.66rem 1.3rem .66rem 1.95rem}
   .hide-m{display:none}
-  /* hero mobile recomposta: texto compacto, foto emoldurada na primeira tela */
+  /* hero mobile recomposta: texto compacto, foto sem moldura na primeira tela */
   .hero{grid-template-columns:1fr;padding:74px 0 0;min-height:0;gap:0}
   .hero-txt{padding:.9rem 1.25rem 0;gap:.8rem}
   .hero-txt .eyebrow{display:flex;align-items:center;gap:.8rem;white-space:nowrap;
@@ -198,11 +199,10 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;paddin
     font-size:.7rem;letter-spacing:.05em;white-space:nowrap}
   .hero-txt .hero-btns .btn::after{left:.8rem;width:7px;height:7px}
   .hero-note{font-size:.83rem;letter-spacing:.02em;white-space:nowrap}
-  .hero-foto{justify-self:stretch;width:auto;height:auto;aspect-ratio:4/3;margin:1.15rem 1.25rem 1.5rem;
-    padding:10px;background:#fffdf7;border:1px solid var(--line)}
+  .hero-foto{justify-self:stretch;width:auto;height:auto;aspect-ratio:4/3;margin:1.15rem 1.25rem 1.5rem}
   .hero-foto picture{display:block;height:100%}
   .hero-foto img{object-position:center}
-  .hero-tag{left:1.1rem;bottom:1.1rem;font-size:.62rem;letter-spacing:.1em;padding:.42rem .85rem;white-space:nowrap}
+  .hero-tag{left:.9rem;bottom:.9rem;font-size:.62rem;letter-spacing:.1em;padding:.42rem .85rem;white-space:nowrap}
   .wa-float{width:54px;height:54px;right:1rem;bottom:1rem}
   .marca,.processo{grid-template-columns:1fr}
   .processo>img{min-height:340px}
