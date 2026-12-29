@@ -39,13 +39,13 @@ export default function App() {
         <section className="hero">
           <div className="hero-txt">
             <p className="eyebrow">Handmade · Barreirinhas — MA ⚓</p>
-            <h1>Bolsas de miçangas,<br /><em>feitas à mão</em><br />uma a uma.</h1>
-            <p className="hero-sub">Feitas para quem busca exclusividade e charme. Cada peça nasce conta a conta no ateliê da Jacy Navegantes, em Barreirinhas, nos Lençóis Maranhenses.</p>
+            <h1><span>Bolsas de miçangas,</span><em>feitas à mão</em><span>uma a uma.</span></h1>
+            <p className="hero-sub">Feitas para quem busca exclusividade e charme. Cada peça nasce conta a conta <span className="hide-m">no ateliê da Jacy Navegantes, </span>em Barreirinhas<span className="hide-m">, nos Lençóis Maranhenses</span>.</p>
             <div className="hero-btns">
               <a className="btn btn-navy" href="#catalogo">Ver o catálogo</a>
               <a className="btn btn-line" href={WA_GERAL} target="_blank" rel="noreferrer">Chamar no WhatsApp</a>
             </div>
-            <p className="hero-note">Valor sob consulta · atendimento pelo WhatsApp (98) 99161-0870</p>
+            <p className="hero-note">Valor sob consulta · <span className="hide-m">atendimento pelo </span>WhatsApp (98) 99161-0870</p>
           </div>
           <div className="hero-foto">
             <picture>

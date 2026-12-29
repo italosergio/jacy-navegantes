@@ -37,6 +37,7 @@ h2{font-size:clamp(2rem,4.5vw,3.2rem)}
 .hero{display:grid;grid-template-columns:1.05fr .95fr;min-height:100svh;padding-top:64px}
 .hero-txt{display:flex;flex-direction:column;justify-content:center;gap:1.4rem;padding:clamp(2rem,6vw,5.5rem)}
 .hero-txt h1{font-size:clamp(2.9rem,6.2vw,5.4rem);font-weight:300}
+.hero-txt h1 span,.hero-txt h1 em{display:block}
 .hero-txt h1 em{font-style:italic;color:var(--gold)}
 .hero-sub{font-size:1.13rem;color:var(--ink2);max-width:34rem;font-weight:300}
 .hero-btns{display:flex;gap:1rem;flex-wrap:wrap}
@@ -146,12 +147,28 @@ footer{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;paddin
 @media(max-width:1020px){.grade{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:760px){
   .hdr nav{display:none}
-  .brand img{height:36px}
-  .hero{grid-template-columns:1fr;padding-top:56px;min-height:0}
-  .hero-txt{padding:1.6rem 1.3rem 1.4rem;gap:.95rem}
-  .hero-txt h1{font-size:2.65rem}
-  .hero-sub{font-size:1.02rem}
-  .hero-foto{min-height:58svh}
+  .hdr{gap:1rem;padding:.55rem 1rem}
+  .brand img{height:40px}
+  .hdr-cta{margin-left:auto;padding:.62rem 1.15rem}
+  .hide-m{display:none}
+  /* hero mobile recomposta: texto compacto, foto emoldurada na primeira tela */
+  .hero{grid-template-columns:1fr;padding-top:74px;min-height:0}
+  .hero-txt{padding:.9rem 1.25rem 0;gap:.8rem}
+  .hero-txt .eyebrow{display:flex;align-items:center;gap:.8rem;white-space:nowrap;
+    font-size:.64rem;letter-spacing:.2em}
+  .hero-txt .eyebrow::after{content:'';flex:1;height:1px;background:var(--line)}
+  .hero-txt h1{font-size:2.3rem;line-height:1.1}
+  .hero-sub{font-size:1rem;line-height:1.55}
+  .hero-txt .hero-btns{display:grid;grid-template-columns:1fr 1fr;gap:.7rem}
+  .hero-txt .hero-btns .btn{justify-content:center;text-align:center;padding:.92rem .4rem;
+    font-size:.74rem;letter-spacing:.06em;white-space:nowrap}
+  .hero-note{font-size:.83rem;letter-spacing:.02em;white-space:nowrap}
+  .hero-foto{min-height:0;aspect-ratio:4/3;margin:1.15rem 1.25rem 1.5rem;
+    padding:10px;background:#fffdf7;border:1px solid var(--line)}
+  .hero-foto picture{display:block;height:100%}
+  .hero-foto img{object-position:center}
+  .hero-tag{left:1.1rem;bottom:1.1rem;font-size:.62rem;letter-spacing:.1em;padding:.42rem .85rem;white-space:nowrap}
+  .wa-float{width:54px;height:54px;right:1rem;bottom:1rem}
   .marca,.processo{grid-template-columns:1fr}
   .processo>img{min-height:340px}
   .passos{grid-template-columns:1fr}
